@@ -22,7 +22,7 @@ Using Visual Studio 2022,
 
 ## License and information
 
-Copyright (c) Tobias Kisling ("tk_dev", "hasderhi") 2025
+Copyright (c) Annabeth Kisling ("tk_dev", "hasderhi") 2025
 This software is released under the MIT-License. Please
 see license.txt for more information.
 
